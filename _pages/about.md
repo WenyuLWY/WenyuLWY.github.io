@@ -35,7 +35,7 @@ Hong Kong openBIM/openGIS AWARDS 2025, Merit Award
 **Structure-Informed Dynamic Visual SLAM in Low Texture Indoor Construction Environments**  
 Wenyu Li, Xinyu Chen, Yantao Yu*  
 Journal of Computing in Civil Engineering. Accepted.  
-[[code]](https://github.com/WenyuLWY/pdvins)
+[[code]](https://github.com/WenyuLWY/pdvins) [[paper]](https://ascelibrary.org/doi/10.1061/JCCEE5.CPENG-7952)
 
 Sensor Fusion and Dynamic SLAM
 ------
